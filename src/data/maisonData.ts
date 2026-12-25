@@ -1,3 +1,10 @@
+import heroHenVoiGioDong from '../assets/images/hero_hen_voi_gio_dong_1798173320860.jpg';
+import heroAoDaiDiSan from '../assets/images/hero_ao_dai_di_san_1798173320246.jpg';
+import lookChanBongDoSon from '../assets/images/look_chan_bong_do_son_1798173322060.jpg';
+import lookChanBongNgocBich from '../assets/images/look_chan_bong_ngoc_bich_1798173323237.jpg';
+import lookAoDaiHoaTiet from '../assets/images/look_ao_dai_hoa_tiet_1798173323753.jpg';
+import atelierCraft from '../assets/images/atelier_savoir_faire_craft_1798173325437.jpg';
+
 export type LookCategory = 'all' | 'chan-bong' | 'ao-dai' | 'couture';
 
 export interface HeroSlide {
@@ -58,12 +65,12 @@ export interface JournalEntry {
 }
 
 export const IMAGES = {
-  heroHenVoiGioDong: '/src/assets/images/hero_hen_voi_gio_dong_1798173320860.jpg',
-  heroAoDaiDiSan: '/src/assets/images/hero_ao_dai_di_san_1798173320246.jpg',
-  lookChanBongDoSon: '/src/assets/images/look_chan_bong_do_son_1798173322060.jpg',
-  lookChanBongNgocBich: '/src/assets/images/look_chan_bong_ngoc_bich_1798173323237.jpg',
-  lookAoDaiHoaTiet: '/src/assets/images/look_ao_dai_hoa_tiet_1798173323753.jpg',
-  atelierCraft: '/src/assets/images/atelier_savoir_faire_craft_1798173325437.jpg',
+  heroHenVoiGioDong,
+  heroAoDaiDiSan,
+  lookChanBongDoSon,
+  lookChanBongNgocBich,
+  lookAoDaiHoaTiet,
+  atelierCraft,
 } as const;
 
 export const HERO_SLIDES: HeroSlide[] = [
