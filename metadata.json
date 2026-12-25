@@ -1,0 +1,6 @@
+{
+  "name": "NTK Đức Hùng — Maison & Haute Couture",
+  "description": "Trang chủ thương hiệu thời trang cao cấp của Nhà Thiết Kế - NSƯT Đức Hùng. Tôn vinh di sản Áo Chần Bông, Áo Dài truyền thống và nghệ thuật thủ công đương đại tại Hà Nội.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
